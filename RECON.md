@@ -1,5 +1,9 @@
 # Phase 0 recon: 2026-11-22
 
+> Historical snapshot, taken before the build started. Some facts below have since changed:
+> the repository is now public, and the default branch has been updated to v0.2.0.
+> See `README.md`, `DELIVERY.md` and `CHANGELOG.md` for the current state.
+
 Branch `feat/adapter-v1`, taken from `test/hpsilab-fixtures-safety` at `c06bb13`. The
 GitHub default branch is `test/hpsilab-fixtures-safety`, and there is no `main`
 branch on the remote. The repository is private, and Faisal has write access.
